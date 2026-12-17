@@ -83,6 +83,7 @@ class MainActivity : AppCompatActivity() {
             if (hasImagePermission()) loadPhotos() else requestPermission()
         }
 
+        showDiagnostic("正在启动：${packageName}\nSDK=${Build.VERSION.SDK_INT}\n权限=${permissionStatus()}")
         if (hasImagePermission()) loadPhotos() else requestPermission()
     }
 
@@ -124,7 +125,7 @@ class MainActivity : AppCompatActivity() {
         photos.addAll(loaded.photos)
         emptyView.visibility = if (photos.isEmpty()) View.VISIBLE else View.GONE
         emptyMessage.text = if (photos.isEmpty()) {
-            "没有读取到照片。\n${loaded.debug}\n\n请确认：系统设置 → 应用管理 → 相册 → 权限 → 照片和视频已允许；也可以点重新加载。"
+            "没有读取到照片。\n${loaded.debug}\n\n权限状态：${permissionStatus()}\n\n请确认：系统设置 → 应用管理 → 相册 → 权限 → 照片和视频已允许；也可以点重新加载。"
         } else {
             ""
         }
@@ -224,3 +225,22 @@ class MainActivity : AppCompatActivity() {
         android.widget.Toast.makeText(this, message, android.widget.Toast.LENGTH_SHORT).show()
     }
 }
+
+
+    private fun permissionStatus(): String {
+        val image = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            Manifest.permission.READ_MEDIA_IMAGES
+        } else {
+            Manifest.permission.READ_EXTERNAL_STORAGE
+        }
+        val imageGranted = ContextCompat.checkSelfPermission(this, image) == PackageManager.PERMISSION_GRANTED
+        val legacyGranted = if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) {
+            ContextCompat.checkSelfPermission(this, Manifest.permission.READ_EXTERNAL_STORAGE) == PackageManager.PERMISSION_GRANTED
+        } else true
+        return "READ_MEDIA_IMAGES=$imageGranted, READ_EXTERNAL_STORAGE=$legacyGranted"
+    }
+
+    private fun showDiagnostic(text: String) {
+        emptyView.visibility = View.VISIBLE
+        emptyMessage.text = text
+    }
