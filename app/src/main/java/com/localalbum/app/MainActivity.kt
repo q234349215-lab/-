@@ -20,7 +20,9 @@ import java.io.File
 class MainActivity : AppCompatActivity() {
 
     private lateinit var recycler: RecyclerView
-    private lateinit var emptyView: TextView
+    private lateinit var emptyView: View
+    private lateinit var emptyMessage: TextView
+    private lateinit var btnRetry: TextView
     private lateinit var topTitle: TextView
     private lateinit var btnSelect: TextView
     private lateinit var bottomBar: View
@@ -47,6 +49,8 @@ class MainActivity : AppCompatActivity() {
 
         recycler = findViewById(R.id.recyclerPhotos)
         emptyView = findViewById(R.id.emptyView)
+        emptyMessage = findViewById(R.id.tvEmptyMessage)
+        btnRetry = findViewById(R.id.btnRetry)
         topTitle = findViewById(R.id.tvTitle)
         btnSelect = findViewById(R.id.btnSelect)
         bottomBar = findViewById(R.id.bottomBar)
@@ -73,6 +77,10 @@ class MainActivity : AppCompatActivity() {
         }
         findViewById<View>(R.id.tabSearch).setOnClickListener {
             showPlaceholder("搜索功能正在完善")
+        }
+
+        btnRetry.setOnClickListener {
+            if (hasImagePermission()) loadPhotos() else requestPermission()
         }
 
         if (hasImagePermission()) loadPhotos() else requestPermission()
@@ -111,9 +119,15 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun loadPhotos() {
+        val loaded = PhotoRepository.loadImages(this)
         photos.clear()
-        photos.addAll(PhotoRepository.loadImages(this))
+        photos.addAll(loaded.photos)
         emptyView.visibility = if (photos.isEmpty()) View.VISIBLE else View.GONE
+        emptyMessage.text = when {
+            loaded.error != null -> "读取照片失败：${loaded.error}\n可尝试授予权限后点击重新加载。"
+            photos.isEmpty() -> "系统媒体库当前没有返回图片。\n如果照片确实存在，请确认权限已允许，并点击重新加载。"
+            else -> ""
+        }
 
         adapter = PhotoAdapter(
             photos,
