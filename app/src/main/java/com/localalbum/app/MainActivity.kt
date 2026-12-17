@@ -43,6 +43,15 @@ class MainActivity : AppCompatActivity() {
         if (granted) loadPhotos() else showPermissionDialog()
     }
 
+    private val folderLauncher = registerForActivityResult(
+        ActivityResultContracts.OpenDocumentTree()
+    ) { uri ->
+        if (uri != null) {
+            PhotoRepository.saveFolder(this, uri)
+            loadPhotos()
+        }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
@@ -81,6 +90,9 @@ class MainActivity : AppCompatActivity() {
 
         btnRetry.setOnClickListener {
             if (hasImagePermission()) loadPhotos() else requestPermission()
+        }
+        findViewById<View>(R.id.btnChooseFolder).setOnClickListener {
+            folderLauncher.launch(null)
         }
 
         showDiagnostic("正在启动：${packageName}\nSDK=${Build.VERSION.SDK_INT}\n权限=${permissionStatus()}")
@@ -125,7 +137,7 @@ class MainActivity : AppCompatActivity() {
         photos.addAll(loaded.photos)
         emptyView.visibility = if (photos.isEmpty()) View.VISIBLE else View.GONE
         emptyMessage.text = if (photos.isEmpty()) {
-            "没有读取到照片。\n${loaded.debug}\n\n权限状态：${permissionStatus()}\n\n请确认：系统设置 → 应用管理 → 相册 → 权限 → 照片和视频已允许；也可以点重新加载。"
+            "系统媒体库没有返回照片。\n${loaded.debug}\n\n权限状态：${permissionStatus()}\n\n最快的办法：点下方“选择照片文件夹”，直接授权相册读取你存放图片的目录。也可以在系统设置中允许照片权限后重新加载。"
         } else {
             ""
         }

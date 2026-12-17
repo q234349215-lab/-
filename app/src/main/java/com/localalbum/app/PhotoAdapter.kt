@@ -32,6 +32,8 @@ class PhotoAdapter(
         holder.image.load(item.uri) {
             crossfade(true)
             placeholder(R.drawable.ic_photos)
+            error(R.drawable.ic_photos)
+            allowRgb565(true)
         }
 
         val isSelected = selected.contains(item.id)
