@@ -224,8 +224,6 @@ class MainActivity : AppCompatActivity() {
     private fun showPlaceholder(message: String) {
         android.widget.Toast.makeText(this, message, android.widget.Toast.LENGTH_SHORT).show()
     }
-}
-
 
     private fun permissionStatus(): String {
         val image = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
@@ -244,3 +242,4 @@ class MainActivity : AppCompatActivity() {
         emptyView.visibility = View.VISIBLE
         emptyMessage.text = text
     }
+}
