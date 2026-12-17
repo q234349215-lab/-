@@ -1,1 +1,13 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDxjb2xvciBuYW1lPSJ3aGl0ZSI+I0ZGRkZGRkZGPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJibGFjayI+I0ZGMDAwMDAwPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJiYWNrZ3JvdW5kIj4jRkZGN0Y3Rjc8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9InN1cmZhY2UiPiNGRkZGRkZGRjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0idGV4dF9wcmltYXJ5Ij4jRkYxQzFDMUU8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9InRleHRfc2Vjb25kYXJ5Ij4jRkY4RThFOTM8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9InNlcGFyYXRvciI+I0ZGRDhEOERDPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJhY2NlbnQiPiNGRjBBODRGRjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0iZGFuZ2VyIj4jRkZGRjNCMzA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9InNlbGVjdGVkX292ZXJsYXkiPiM2NjAwMDAwMDwvY29sb3I+CjwvcmVzb3VyY2VzPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="background">#FFF7F7F7</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="text_primary">#FF1C1C1E</color>
+    <color name="text_secondary">#FF8E8E93</color>
+    <color name="separator">#FFD8D8DC</color>
+    <color name="accent">#FF0A84FF</color>
+    <color name="danger">#FFFF3B30</color>
+    <color name="selected_overlay">#66000000</color>
+</resources>

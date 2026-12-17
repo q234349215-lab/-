@@ -1,1 +1,106 @@
-cGFja2FnZSBjb20ubG9jYWxhbGJ1bS5hcHAKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC53aWRnZXQuSW1hZ2VWaWV3CmltcG9ydCBhbmRyb2lkLndpZGdldC5UZXh0VmlldwppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LmFwcC5BcHBDb21wYXRBY3Rpdml0eQppbXBvcnQgYW5kcm9pZHgudmlld3BhZ2VyMi53aWRnZXQuVmlld1BhZ2VyMgppbXBvcnQgY29pbC5sb2FkCgpjbGFzcyBQaG90b1ZpZXdlckFjdGl2aXR5IDogQXBwQ29tcGF0QWN0aXZpdHkoKSB7CgogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgdmlld1BhZ2VyOiBWaWV3UGFnZXIyCiAgICBwcml2YXRlIGxhdGVpbml0IHZhciB0dkluZGV4OiBUZXh0VmlldwogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgYnRuRmF2b3JpdGU6IFRleHRWaWV3CiAgICBwcml2YXRlIHZhbCB1cmlzID0gbXV0YWJsZUxpc3RPZjxVcmk+KCkKCiAgICBvdmVycmlkZSBmdW4gb25DcmVhdGUoc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/KSB7CiAgICAgICAgc3VwZXIub25DcmVhdGUoc2F2ZWRJbnN0YW5jZVN0YXRlKQogICAgICAgIHNldENvbnRlbnRWaWV3KFIubGF5b3V0LmFjdGl2aXR5X3ZpZXdlcikKCiAgICAgICAgdmFsIHJhdyA9IGludGVudC5nZXRTdHJpbmdBcnJheUxpc3RFeHRyYShFWFRSQV9VUklTKS5vckVtcHR5KCkKICAgICAgICB1cmlzLmFkZEFsbChyYXcubWFwTm90TnVsbCB7IHJ1bkNhdGNoaW5nIHsgVXJpLnBhcnNlKGl0KSB9LmdldE9yTnVsbCgpIH0pCiAgICAgICAgdmFsIHN0YXJ0ID0gaW50ZW50LmdldEludEV4dHJhKEVYVFJBX1BPU0lUSU9OLCAwKS5jb2VyY2VJbigwLCAodXJpcy5zaXplIC0gMSkuY29lcmNlQXRMZWFzdCgwKSkKCiAgICAgICAgdmlld1BhZ2VyID0gZmluZFZpZXdCeUlkKFIuaWQudmlld1BhZ2VyKQogICAgICAgIHR2SW5kZXggPSBmaW5kVmlld0J5SWQoUi5pZC50dkluZGV4KQogICAgICAgIGJ0bkZhdm9yaXRlID0gZmluZFZpZXdCeUlkKFIuaWQuYnRuRmF2b3JpdGUpCgogICAgICAgIHZpZXdQYWdlci5hZGFwdGVyID0gVmlld2VyQWRhcHRlcih1cmlzKQogICAgICAgIHZpZXdQYWdlci5zZXRDdXJyZW50SXRlbShzdGFydCwgZmFsc2UpCiAgICAgICAgdXBkYXRlSW5kZXgoc3RhcnQpCgogICAgICAgIHZpZXdQYWdlci5yZWdpc3Rlck9uUGFnZUNoYW5nZUNhbGxiYWNrKG9iamVjdCA6IFZpZXdQYWdlcjIuT25QYWdlQ2hhbmdlQ2FsbGJhY2soKSB7CiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblBhZ2VTZWxlY3RlZChwb3NpdGlvbjogSW50KSA9IHVwZGF0ZUluZGV4KHBvc2l0aW9uKQogICAgICAgIH0pCgogICAgICAgIGZpbmRWaWV3QnlJZDxUZXh0Vmlldz4oUi5pZC5idG5DbG9zZSkuc2V0T25DbGlja0xpc3RlbmVyIHsgZmluaXNoKCkgfQogICAgICAgIGZpbmRWaWV3QnlJZDxUZXh0Vmlldz4oUi5pZC5idG5TaGFyZSkuc2V0T25DbGlja0xpc3RlbmVyIHsgc2hhcmVDdXJyZW50KCkgfQogICAgICAgIGJ0bkZhdm9yaXRlLnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgIGJ0bkZhdm9yaXRlLnRleHQgPSBpZiAoYnRuRmF2b3JpdGUudGV4dCA9PSBnZXRTdHJpbmcoUi5zdHJpbmcuZmF2b3JpdGUpKSB7CiAgICAgICAgICAgICAgICBnZXRTdHJpbmcoUi5zdHJpbmcudW5mYXZvcml0ZSkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGdldFN0cmluZyhSLnN0cmluZy5mYXZvcml0ZSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBmaW5kVmlld0J5SWQ8VGV4dFZpZXc+KFIuaWQuYnRuRGVsZXRlKS5zZXRPbkNsaWNrTGlzdGVuZXIgeyBkZWxldGVDdXJyZW50KCkgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHVwZGF0ZUluZGV4KHBvc2l0aW9uOiBJbnQpIHsKICAgICAgICB0dkluZGV4LnRleHQgPSBpZiAodXJpcy5zaXplID4gMSkgIiR7cG9zaXRpb24gKyAxfSAvICR7dXJpcy5zaXplfSIgZWxzZSAiIgogICAgfQoKICAgIHByaXZhdGUgZnVuIHNoYXJlQ3VycmVudCgpIHsKICAgICAgICBpZiAodXJpcy5pc0VtcHR5KCkpIHJldHVybgogICAgICAgIHZhbCBpbnRlbnQgPSBJbnRlbnQoSW50ZW50LkFDVElPTl9TRU5EKS5hcHBseSB7CiAgICAgICAgICAgIHR5cGUgPSAiaW1hZ2UvKiIKICAgICAgICAgICAgcHV0RXh0cmEoSW50ZW50LkVYVFJBX1NUUkVBTSwgdXJpc1t2aWV3UGFnZXIuY3VycmVudEl0ZW1dKQogICAgICAgICAgICBhZGRGbGFncyhJbnRlbnQuRkxBR19HUkFOVF9SRUFEX1VSSV9QRVJNSVNTSU9OKQogICAgICAgIH0KICAgICAgICBzdGFydEFjdGl2aXR5KEludGVudC5jcmVhdGVDaG9vc2VyKGludGVudCwgZ2V0U3RyaW5nKFIuc3RyaW5nLnNoYXJlKSkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGVsZXRlQ3VycmVudCgpIHsKICAgICAgICBpZiAodXJpcy5pc0VtcHR5KCkpIHJldHVybgogICAgICAgIHZhbCB1cmkgPSB1cmlzW3ZpZXdQYWdlci5jdXJyZW50SXRlbV0KICAgICAgICB0cnkgewogICAgICAgICAgICBjb250ZW50UmVzb2x2ZXIuZGVsZXRlKHVyaSwgbnVsbCwgbnVsbCkKICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICB9CiAgICAgICAgZmluaXNoKCkKICAgIH0KCiAgICBwcml2YXRlIGNsYXNzIFZpZXdlckFkYXB0ZXIocHJpdmF0ZSB2YWwgaXRlbXM6IExpc3Q8VXJpPikgOgogICAgICAgIGFuZHJvaWR4LnJlY3ljbGVydmlldy53aWRnZXQuUmVjeWNsZXJWaWV3LkFkYXB0ZXI8Vmlld2VyQWRhcHRlci5WSD4oKSB7CgogICAgICAgIGNsYXNzIFZIKHZhbCBpbWFnZTogSW1hZ2VWaWV3KSA6IGFuZHJvaWR4LnJlY3ljbGVydmlldy53aWRnZXQuUmVjeWNsZXJWaWV3LlZpZXdIb2xkZXIoaW1hZ2UpCgogICAgICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZVZpZXdIb2xkZXIocGFyZW50OiBhbmRyb2lkLnZpZXcuVmlld0dyb3VwLCB2aWV3VHlwZTogSW50KTogVkggewogICAgICAgICAgICB2YWwgaW1hZ2UgPSBJbWFnZVZpZXcocGFyZW50LmNvbnRleHQpLmFwcGx5IHsKICAgICAgICAgICAgICAgIGxheW91dFBhcmFtcyA9IGFuZHJvaWQudmlldy5WaWV3R3JvdXAuTGF5b3V0UGFyYW1zKAogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQudmlldy5WaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCwKICAgICAgICAgICAgICAgICAgICBhbmRyb2lkLnZpZXcuVmlld0dyb3VwLkxheW91dFBhcmFtcy5NQVRDSF9QQVJFTlQKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIHNjYWxlVHlwZSA9IEltYWdlVmlldy5TY2FsZVR5cGUuRklUX0NFTlRFUgogICAgICAgICAgICAgICAgc2V0QmFja2dyb3VuZENvbG9yKGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3IuQkxBQ0spCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIFZIKGltYWdlKQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uQmluZFZpZXdIb2xkZXIoaG9sZGVyOiBWSCwgcG9zaXRpb246IEludCkgewogICAgICAgICAgICBob2xkZXIuaW1hZ2UubG9hZChpdGVtc1twb3NpdGlvbl0pIHsKICAgICAgICAgICAgICAgIGNyb3NzZmFkZSh0cnVlKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gZ2V0SXRlbUNvdW50KCk6IEludCA9IGl0ZW1zLnNpemUKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgRVhUUkFfVVJJUyA9ICJ1cmlzIgogICAgICAgIGNvbnN0IHZhbCBFWFRSQV9QT1NJVElPTiA9ICJwb3NpdGlvbiIKICAgIH0KfQo=
+package com.localalbum.app
+
+import android.content.Intent
+import android.net.Uri
+import android.os.Bundle
+import android.view.View
+import android.widget.ImageView
+import android.widget.TextView
+import androidx.appcompat.app.AppCompatActivity
+import androidx.viewpager2.widget.ViewPager2
+import coil.load
+
+class PhotoViewerActivity : AppCompatActivity() {
+
+    private lateinit var viewPager: ViewPager2
+    private lateinit var tvIndex: TextView
+    private lateinit var btnFavorite: TextView
+    private val uris = mutableListOf<Uri>()
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_viewer)
+
+        val raw = intent.getStringArrayListExtra(EXTRA_URIS).orEmpty()
+        uris.addAll(raw.mapNotNull { runCatching { Uri.parse(it) }.getOrNull() })
+        val start = intent.getIntExtra(EXTRA_POSITION, 0).coerceIn(0, (uris.size - 1).coerceAtLeast(0))
+
+        viewPager = findViewById(R.id.viewPager)
+        tvIndex = findViewById(R.id.tvIndex)
+        btnFavorite = findViewById(R.id.btnFavorite)
+
+        viewPager.adapter = ViewerAdapter(uris)
+        viewPager.setCurrentItem(start, false)
+        updateIndex(start)
+
+        viewPager.registerOnPageChangeCallback(object : ViewPager2.OnPageChangeCallback() {
+            override fun onPageSelected(position: Int) = updateIndex(position)
+        })
+
+        findViewById<TextView>(R.id.btnClose).setOnClickListener { finish() }
+        findViewById<TextView>(R.id.btnShare).setOnClickListener { shareCurrent() }
+        btnFavorite.setOnClickListener {
+            btnFavorite.text = if (btnFavorite.text == getString(R.string.favorite)) {
+                getString(R.string.unfavorite)
+            } else {
+                getString(R.string.favorite)
+            }
+        }
+        findViewById<TextView>(R.id.btnDelete).setOnClickListener { deleteCurrent() }
+    }
+
+    private fun updateIndex(position: Int) {
+        tvIndex.text = if (uris.size > 1) "${position + 1} / ${uris.size}" else ""
+    }
+
+    private fun shareCurrent() {
+        if (uris.isEmpty()) return
+        val intent = Intent(Intent.ACTION_SEND).apply {
+            type = "image/*"
+            putExtra(Intent.EXTRA_STREAM, uris[viewPager.currentItem])
+            addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+        }
+        startActivity(Intent.createChooser(intent, getString(R.string.share)))
+    }
+
+    private fun deleteCurrent() {
+        if (uris.isEmpty()) return
+        val uri = uris[viewPager.currentItem]
+        try {
+            contentResolver.delete(uri, null, null)
+        } catch (_: Exception) {
+        }
+        finish()
+    }
+
+    private class ViewerAdapter(private val items: List<Uri>) :
+        androidx.recyclerview.widget.RecyclerView.Adapter<ViewerAdapter.VH>() {
+
+        class VH(val image: ImageView) : androidx.recyclerview.widget.RecyclerView.ViewHolder(image)
+
+        override fun onCreateViewHolder(parent: android.view.ViewGroup, viewType: Int): VH {
+            val image = ImageView(parent.context).apply {
+                layoutParams = android.view.ViewGroup.LayoutParams(
+                    android.view.ViewGroup.LayoutParams.MATCH_PARENT,
+                    android.view.ViewGroup.LayoutParams.MATCH_PARENT
+                )
+                scaleType = ImageView.ScaleType.FIT_CENTER
+                setBackgroundColor(android.graphics.Color.BLACK)
+            }
+            return VH(image)
+        }
+
+        override fun onBindViewHolder(holder: VH, position: Int) {
+            holder.image.load(items[position]) {
+                crossfade(true)
+            }
+        }
+
+        override fun getItemCount(): Int = items.size
+    }
+
+    companion object {
+        const val EXTRA_URIS = "uris"
+        const val EXTRA_POSITION = "position"
+    }
+}

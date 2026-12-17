@@ -1,1 +1,1 @@
-LWtlZXAgY2xhc3MgY29tLmxvY2FsYWxidW0uYXBwLioqIHsgKjsgfQo=
+-keep class com.localalbum.app.** { *; }

@@ -1,1 +1,11 @@
-cGFja2FnZSBjb20ubG9jYWxhbGJ1bS5hcHAKCmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKCmRhdGEgY2xhc3MgUGhvdG9JdGVtKAogICAgdmFsIGlkOiBMb25nLAogICAgdmFsIHVyaTogVXJpLAogICAgdmFsIGRhdGVBZGRlZDogTG9uZywKICAgIHZhbCBkaXNwbGF5TmFtZTogU3RyaW5nLAogICAgdmFyIGZhdm9yaXRlOiBCb29sZWFuID0gZmFsc2UKKQo=
+package com.localalbum.app
+
+import android.net.Uri
+
+data class PhotoItem(
+    val id: Long,
+    val uri: Uri,
+    val dateAdded: Long,
+    val displayName: String,
+    var favorite: Boolean = false
+)
